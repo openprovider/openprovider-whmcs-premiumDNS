@@ -1,4 +1,9 @@
 # Changelog
+## v1.1.1
+
+###### Bugfixes
+- Fixed: Checkout with an existing domain failed for non-Premium DNS products.
+
 ## v1.1.0
 
 ###### Features and improvements
